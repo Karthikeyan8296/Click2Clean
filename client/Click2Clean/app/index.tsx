@@ -1,10 +1,7 @@
 import { Text, View } from "react-native";
 import "./../global.css";
+import { Redirect } from "expo-router";
 
 export default function Index() {
-  return (
-    <View className="flex-1 items-center justify-center">
-      <Text className="text-lg font-bold">Click2Clean</Text>
-    </View>
-  );
+  return <Redirect href="/(auth)/Welcome" />;
 }
