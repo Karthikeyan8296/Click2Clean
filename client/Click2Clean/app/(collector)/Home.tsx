@@ -146,7 +146,7 @@ export default function Home() {
           </View>
           <Pressable
             onPress={() => {
-              router.push("/(collector)/CollectorProfile");
+              router.push("/(collector)/collectorProfile");
             }}
             className="h-12 w-12 items-center justify-center rounded-full border border-neutral-200"
           >

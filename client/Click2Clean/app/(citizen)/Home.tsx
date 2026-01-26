@@ -182,7 +182,7 @@ const Home = () => {
 
           <Pressable
             onPress={() => {
-              router.push("/(citizen)/CitizenProfile");
+              router.push("/(citizen)/citizenProfile");
             }}
             className="h-12 w-12 items-center justify-center rounded-full border border-neutral-200"
           >
@@ -293,7 +293,7 @@ const Home = () => {
 
       {/* FAB */}
       <Pressable
-        onPress={() => router.push("/(citizen)/NewReport")}
+        onPress={() => router.push("/(citizen)/newReport")}
         className="absolute bottom-8 right-6 h-14 w-14 items-center justify-center rounded-full bg-neutral-900"
         style={{
           shadowColor: "#000",
